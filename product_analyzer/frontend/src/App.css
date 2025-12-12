@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  background: linear-gradient(135deg, #f5f7fa 0%, #730085 100%); 
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  color: #000000; 
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+p {
+  color: #000000;
+  font-size: 0.9rem;
+}
+
+textarea {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-family: inherit;
+  margin-bottom: 15px;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #4a00e0;
+}
+
+button {
+  background-color: #730085; 
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.reviews-list h2 {
+  font-size: 1.2rem;
+  margin-top: 30px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+  color: #333;
+}
+
+.review-card {
+  background: #fdfdfd;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.review-header {
+  margin-bottom: 10px;
+}
+
+.review-text {
+  font-size: 1rem;
+  color: #730085;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.review-summary {
+  background-color: #730085;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #8e2de2;
+  font-size: 0.9rem;
+}
+
+.badge {
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: white;
+}
+
+.badge.Positive { background-color: #00b894; } /* Hijau Mint */
+.badge.Negative { background-color: #ff7675; } /* Merah Soft */
+.badge.Neutral  { background-color: #b2bec3; } /* Abu-abu */
