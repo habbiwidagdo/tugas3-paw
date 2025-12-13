@@ -52,7 +52,9 @@ git clone [https://github.com/username-anda/nama-repo.git](https://github.com/us
 cd nama-repo
 ```
 
-### Setup Backend (Pyramid)
+---
+
+### 2. Setup Backend (Pyramid)
 Buka terminal dan arahkan ke folder backend:
 ```bash
 cd backend
@@ -94,3 +96,27 @@ Jalankan Server Backend:
 pserve development.ini --reload
 ```
 Server akan berjalan di http://localhost:6543
+
+---
+
+### 3. Setup Frontend (React)
+Buka terminal baru, arahkan ke folder frontend:
+```bash
+cd frontend
+
+# Install Dependensi
+npm install
+
+# Jalankan Server Frontend
+npm run dev
+```
+Aplikasi akan berjalan di http://localhost:5173
+
+---
+
+Dokumentasi API
+Backend menyediakan endpoint berikut:
+| Method | Endpoint | Deskripsi |
+| --- | --- | --- |
+| `GET` | `/api/reviews` | Mengambil semua riwayat ulasan dari database. |
+| `POST` | `/api/analyze-review` | Menganalisis teks ulasan baru (Sentimen + Rangkuman). |
