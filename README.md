@@ -120,3 +120,19 @@ Backend menyediakan endpoint berikut:
 | --- | --- | --- |
 | `GET` | `/api/reviews` | Mengambil semua riwayat ulasan dari database. |
 | `POST` | `/api/analyze-review` | Menganalisis teks ulasan baru (Sentimen + Rangkuman). |
+
+Contoh Payload POST:
+```bash
+{
+  "review_text": "Barangnya bagus banget, tapi pengiriman agak lama."
+}
+```
+
+---
+
+Catatan Penting
+* Jika mengalami error 429 (Too Many Requests), itu berarti limit API gratis sedang habis. Tunggu beberapa saat sebelum mencoba lagi.
+* File `.env` tidak disertakan dalam repository ini demi keamanan data (tercantum di `.gitignore`).
+
+---
+
