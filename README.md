@@ -136,3 +136,5 @@ Catatan Penting
 
 ---
 
+Screenshot Aplikasi Website
+![Aplikasih Website Product Review Analyzer](tangkapanlayar.png)
