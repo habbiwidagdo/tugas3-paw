@@ -130,11 +130,11 @@ Contoh Payload POST:
 
 ---
 
-Catatan Penting
+## Catatan Penting
 * Jika mengalami error 429 (Too Many Requests), itu berarti limit API gratis sedang habis. Tunggu beberapa saat sebelum mencoba lagi.
 * File `.env` tidak disertakan dalam repository ini demi keamanan data (tercantum di `.gitignore`).
 
 ---
 
-Screenshot Aplikasi Website
+## Screenshot Aplikasi Website
 ![Aplikasih Website Product Review Analyzer](tangkapanlayar.png)
